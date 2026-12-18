@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kling-ai-cn",
+  "version": "1.0.0",
+  "description": "Connect GitHub Copilot to Kling AI China Mainland Remote MCP (klingai.com) over OAuth 2.1 for video, image, audio, voice, motion-control, and Elements workflows.",
+  "author": {
+    "name": "KLING AI Developers",
+    "url": "https://github.com/klingai-developer/copilot-plugin"
+  },
+  "homepage": "https://github.com/klingai-developer/copilot-plugin/tree/main/plugins/kling-ai-cn",
+  "repository": "https://github.com/klingai-developer/copilot-plugin",
+  "license": "MIT",
+  "keywords": [
+    "kling-ai",
+    "klingai",
+    "china",
+    "mcp",
+    "video-generation",
+    "image-generation",
+    "audio-generation",
+    "copilot"
+  ]
+}
